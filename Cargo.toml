@@ -23,7 +23,7 @@ license = "Apache-2.0 OR BSD-3-Clause"
 [workspace.dependencies]
 asn1 = { version = "0.24.1", default-features = false }
 base64 = "0.23"
-cc = "1.2.63"
+cc = "1.4.3"
 cfg-if = "1"
 foreign-types = "0.3"
 foreign-types-shared = "0.1"
@@ -36,3 +36,8 @@ self_cell = "1"
 
 [profile.release]
 overflow-checks = true
+
+[patch.crates-io]
+libc = { git = "https://github.com/qnx-ports/libc-rs", branch = "qnx-0.2.190" }
+cc = { git = "https://github.com/qnx-ports/cc-rs", branch = "qnx-1.4.3" }
+target-lexicon = { git = "https://github.com/qnx-ports/target-lexicon.git", branch = "qnx-0.13.5" }
